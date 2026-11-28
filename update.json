@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.2.apk",
-  "sha256": "880931e0e559aa7a30d7fd7e55a8f02cafdf264940c3b5dd297013d1f6aec8f5",
-  "sizeBytes": 75905295,
+  "versionCode": 9,
+  "versionName": "1.5.3",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.3.apk",
+  "sha256": "12edd3450c34fb2e4a421ba1572a3fe0d574314655b683c83773901582529b13",
+  "sizeBytes": 75921679,
   "certSha256": "B8:EC:BF:96:55:C3:77:F3:49:2C:94:FC:EA:9E:73:C0:49:1F:A4:1D:9A:EA:14:EF:B2:2A:F2:DC:F5:ED:DA:1A",
-  "signature": "MEUCIG4J4ngnDrp694ZuGVbsAM0Yqc5SqTtt1ESUX4WJKivxAiEApJpui/tFBMabycpspAXVxJJi7pbNyPR0W2YNEYfn7A4=",
-  "notes": "Вход по отпечатку или лицу при запуске, в том числе для администратора. После входа по паролю приложение предложит включить биометрию. Замки и изменение настроек по-прежнему подтверждаются паролем."
+  "signature": "MEUCIDZiWB4qZ2VESh1LE0fWLvCxX3TXXeNDlfAWagkrhH2wAiEAh50GCagJPpqAA9apP/t56PhDxYx4CP0W3wF0mG4ZMlY=",
+  "notes": "Исправлен пустой поиск камер в сети: поиск идёт строго через Wi-Fi, даже при включённом VPN или мобильном интернете, показывает все устройства сети и диагностику. В Настройках появился переключатель «Разрешить снимки экрана» (для администратора)."
 }
