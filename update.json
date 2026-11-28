@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.3.0.apk",
-  "sha256": "4e523e02327fdd219dc603ba78c82f5a7ea9a408e8cbbadc5472ac24c751d4e0",
-  "notes": "Новый дизайн: фирменная иконка, неоновая палитра, фоновые изображения на экране входа и главном экране.",
-  "sizeBytes": 71991424
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.4.0.apk",
+  "sha256": "64998a61f47b7d7c07e9d3d4e216dca3c64000f3030a725bbb10c9ed44bb4de8",
+  "notes": "Новый дизайн 2.0: плавающая панель навигации, стеклянные карточки, круглая кнопка замка, лента камер, демо-кадры.",
+  "sizeBytes": 72211780
 }
