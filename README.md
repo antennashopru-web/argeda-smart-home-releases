@@ -1,9 +1,9 @@
 # ARGEDA SMART HOME — выпуски
 
-**Скачать последнюю версию:** [ARGEDA-SmartHome-1.5.1.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.1.apk) (≈ 72 МБ)
+**Скачать последнюю версию:** [ARGEDA-SmartHome-1.5.2.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.2.apk) (≈ 72 МБ)
 
-- Версия 1.5.1 (versionCode 7), пакет `ru.argeda.smarthome`
-- SHA-256 файла: `0557dbcce4f698716de75b250a7d6fefe290863b610aaa178cddfe7de2e86e2b`
+- Версия 1.5.2 (versionCode 8), пакет `ru.argeda.smarthome`
+- SHA-256 файла: `880931e0e559aa7a30d7fd7e55a8f02cafdf264940c3b5dd297013d1f6aec8f5`
 - Сертификат подписи (SHA-256): `B8:EC:BF:96:55:C3:77:F3:49:2C:94:FC:EA:9E:73:C0:49:1F:A4:1D:9A:EA:14:EF:B2:2A:F2:DC:F5:ED:DA:1A`
 
 ## Переход с 1.4.0 и старше (один раз)
@@ -16,7 +16,12 @@
 Дальше обновления снова приходят автоматически. Файл `update.json` подписан ключом ARGEDA,
 приложение проверяет подпись и сертификат APK перед установкой.
 
-## Что нового в 1.5.1
+## Что нового в 1.5.2
+
+- Вход по отпечатку или лицу сразу при запуске, в том числе для администратора. Предложение включить появляется после входа по паролю.
+- Открытие замков и изменение настроек по-прежнему подтверждаются паролем.
+
+## 1.5.1
 
 - Поиск камер в Wi-Fi-сети без ONVIF («Новая камера» → «Поиск в сети»): находит EZVIZ, Hikvision, Dahua и др., показывает IP и подставляет RTSP-адрес.
 - Для EZVIZ: логин `admin`, пароль — код подтверждения (6 букв на наклейке камеры).
