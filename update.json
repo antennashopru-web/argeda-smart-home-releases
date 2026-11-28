@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.2.0.apk",
+  "sha256": "51f82b93e1df4bccd6a90e4b148d54571c6aa3507cc82ec33688ef47e4c95f54",
+  "notes": "Вход по отпечатку пальца. Автоматическое обновление приложения.",
+  "sizeBytes": 71872946
+}
