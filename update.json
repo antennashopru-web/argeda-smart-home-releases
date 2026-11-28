@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.2.0.apk",
-  "sha256": "51f82b93e1df4bccd6a90e4b148d54571c6aa3507cc82ec33688ef47e4c95f54",
-  "notes": "Вход по отпечатку пальца. Автоматическое обновление приложения.",
-  "sizeBytes": 71872946
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.3.0.apk",
+  "sha256": "4e523e02327fdd219dc603ba78c82f5a7ea9a408e8cbbadc5472ac24c751d4e0",
+  "notes": "Новый дизайн: фирменная иконка, неоновая палитра, фоновые изображения на экране входа и главном экране.",
+  "sizeBytes": 71991424
 }

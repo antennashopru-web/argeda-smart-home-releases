@@ -2,9 +2,9 @@
 
 Здесь публикуются только готовые установочные файлы приложения. Исходный код хранится в закрытом репозитории.
 
-**Скачать последнюю версию:** [ARGEDA-SmartHome-1.2.0.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.2.0.apk) (≈ 69 МБ)
+**Скачать последнюю версию:** [ARGEDA-SmartHome-1.3.0.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.3.0.apk) (≈ 69 МБ)
 
-SHA-256: `51f82b93e1df4bccd6a90e4b148d54571c6aa3507cc82ec33688ef47e4c95f54`
+SHA-256: `4e523e02327fdd219dc603ba78c82f5a7ea9a408e8cbbadc5472ac24c751d4e0`
 
 `update.json` читает само приложение: при запуске и каждые 6 часов оно проверяет, есть ли новая версия,
 скачивает APK, сверяет контрольную сумму и предлагает установить. Android устанавливает обновление
