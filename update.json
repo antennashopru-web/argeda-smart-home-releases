@@ -1,8 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.4.0.apk",
-  "sha256": "64998a61f47b7d7c07e9d3d4e216dca3c64000f3030a725bbb10c9ed44bb4de8",
-  "notes": "Новый дизайн 2.0: плавающая панель навигации, стеклянные карточки, круглая кнопка замка, лента камер, демо-кадры.",
-  "sizeBytes": 72211780
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.0.apk",
+  "sha256": "e968440e13476a91302197b619aff5cf5012f5f7b0a88e72e69709f146a1a989",
+  "sizeBytes": 75839759,
+  "certSha256": "B8:EC:BF:96:55:C3:77:F3:49:2C:94:FC:EA:9E:73:C0:49:1F:A4:1D:9A:EA:14:EF:B2:2A:F2:DC:F5:ED:DA:1A",
+  "signature": "MEUCIQClYkkBVuovIPayc7ZsqnPWlrm0xELAkl4mMSQfOA0AQQIgd5e0vAF5rK/UtH9xCOjBn0YTm3Siw5p+SgLSkaZ85rs=",
+  "notes": "Исправления безопасности по аудиту: права и подтверждение замков проверяет сервер, лимит попыток пароля, повторный пароль для администрирования, честный статус при потере связи, фоновая охрана, шифрование базы, подписанные обновления. Новый ключ подписи: удалите старую версию после установки."
 }
