@@ -1,9 +1,9 @@
 # ARGEDA SMART HOME — выпуски
 
-**Скачать последнюю версию:** [ARGEDA-SmartHome-1.5.6.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.6.apk) (≈ 72 МБ)
+**Скачать последнюю версию:** [ARGEDA-SmartHome-1.5.7.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.7.apk) (≈ 72 МБ)
 
-- Версия 1.5.6 (versionCode 12), пакет `ru.argeda.smarthome`
-- SHA-256 файла: `c6da434876ab0cb25012c55aeb488f209c1dc539d7c6efb0875e35b4ec46b940`
+- Версия 1.5.7 (versionCode 13), пакет `ru.argeda.smarthome`
+- SHA-256 файла: `702b1c80d4fbeff64d9e0ca6e72c24e6c367ccd9cf6dc929fb7d13bc0cea568d`
 - Сертификат подписи (SHA-256): `B8:EC:BF:96:55:C3:77:F3:49:2C:94:FC:EA:9E:73:C0:49:1F:A4:1D:9A:EA:14:EF:B2:2A:F2:DC:F5:ED:DA:1A`
 
 ## Переход с 1.4.0 и старше (один раз)
@@ -15,6 +15,10 @@
 
 Дальше обновления снова приходят автоматически. Файл `update.json` подписан ключом ARGEDA,
 приложение проверяет подпись и сертификат APK перед установкой.
+
+## Что нового в 1.5.7
+
+- Мастер добавления камеры по марке: что включить в камере, автоподбор адреса и субпотока, честное сообщение, если у камеры нет локального видео. Проверка подключения перед сохранением везде, включая ONVIF, и точные причины ошибок. Экран камер больше не тормозит: недоступная камера не запускает проигрыватель, повторы ограничены, в списке играют только лёгкие субпотоки.
 
 ## Что нового в 1.5.6
 
