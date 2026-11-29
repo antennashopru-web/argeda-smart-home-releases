@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.5",
-  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.5.apk",
-  "sha256": "802b180dc566136dfca8aea84eb850f42a50e43218000fc6466ead242326e915",
-  "sizeBytes": 75987211,
+  "versionCode": 12,
+  "versionName": "1.5.6",
+  "apkUrl": "https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.6.apk",
+  "sha256": "c6da434876ab0cb25012c55aeb488f209c1dc539d7c6efb0875e35b4ec46b940",
+  "sizeBytes": 75987215,
   "certSha256": "B8:EC:BF:96:55:C3:77:F3:49:2C:94:FC:EA:9E:73:C0:49:1F:A4:1D:9A:EA:14:EF:B2:2A:F2:DC:F5:ED:DA:1A",
-  "signature": "MEQCIFv5Lkvi5H6iQSzNOrvrNpE5jRtvr2dRp9r4KTZZZzB5AiB9oJD++ABQuuSy+8Mbnu66an9G2aeMC5T4NXhXZWRV+Q==",
-  "notes": "Поиск камер, ONVIF и видео больше не уходят в точку доступа телефона (swlan0): используется домашний Wi-Fi. Диагностика сообщает, если телефон раздаёт интернет или не подключён к Wi-Fi."
+  "signature": "MEYCIQCbuI9auu/Gj8oxvidEJUo+8vXF9gq8389eQCcMIuE4BgIhAKd8mM/QGpnd1uy/622O4L1Epf0YsfLbQadqXarL5O9o",
+  "notes": "Если VPN на телефоне не разрешает обращаться к домашней сети, приложение пробует обычное соединение, а при неудаче понятно просит выключить VPN. Вместо системных текстов ошибок — понятные сообщения."
 }
