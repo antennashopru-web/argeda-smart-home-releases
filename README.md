@@ -1,9 +1,9 @@
 # ARGEDA SMART HOME — выпуски
 
-**Скачать последнюю версию:** [ARGEDA-SmartHome-1.5.4.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.4.apk) (≈ 72 МБ)
+**Скачать последнюю версию:** [ARGEDA-SmartHome-1.5.5.apk](https://raw.githubusercontent.com/antennashopru-web/argeda-smart-home-releases/main/ARGEDA-SmartHome-1.5.5.apk) (≈ 72 МБ)
 
-- Версия 1.5.4 (versionCode 10), пакет `ru.argeda.smarthome`
-- SHA-256 файла: `a2c2a70c883d761bd1eb61c37fe366790e2e08576873959d20864d7231731b8e`
+- Версия 1.5.5 (versionCode 11), пакет `ru.argeda.smarthome`
+- SHA-256 файла: `802b180dc566136dfca8aea84eb850f42a50e43218000fc6466ead242326e915`
 - Сертификат подписи (SHA-256): `B8:EC:BF:96:55:C3:77:F3:49:2C:94:FC:EA:9E:73:C0:49:1F:A4:1D:9A:EA:14:EF:B2:2A:F2:DC:F5:ED:DA:1A`
 
 ## Переход с 1.4.0 и старше (один раз)
@@ -16,7 +16,11 @@
 Дальше обновления снова приходят автоматически. Файл `update.json` подписан ключом ARGEDA,
 приложение проверяет подпись и сертификат APK перед установкой.
 
-## Что нового в 1.5.4
+## Что нового в 1.5.5
+
+- При включённой точке доступа телефона поиск камер, ONVIF и видео идут через домашний Wi-Fi, а не через раздачу.
+
+## 1.5.4
 
 - Видео и ONVIF с камер в домашней сети идут через Wi-Fi, даже при включённом VPN.
 - «Проверить подключение» при добавлении камеры, редактирование камеры, понятные ошибки видео.
